@@ -1,16 +1,54 @@
-# React + Vite
+# 🐱 Котогенератор
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Котогенератор — веб-приложение для получения случайных фотографий кошек с использованием открытого The Cat API.
 
-Currently, two official plugins are available:
+Проект разработан в учебных целях для изучения React и взаимодействия с внешними API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Функциональные возможности
 
-## React Compiler
+- Получение случайной фотографии котика.
+- Генерация новой фотографии по нажатию кнопки.
+- Автоматическая загрузка фотографии при открытии сайта.
+- Отображение индикатора загрузки.
+- Обработка ошибок API и загрузки изображений.
+- Блокировка кнопки во время загрузки.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Используемые технологии
 
-## Expanding the ESLint configuration
+- React — разработка пользовательского интерфейса.
+- Vite — сборка и запуск проекта.
+- JavaScript — логика приложения.
+- HTML и CSS — структура и оформление.
+- The Cat API — получение фотографий кошек.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Установка и запуск
+
+Для запуска проекта необходимо установить Node.js и npm.
+
+1. Клонировать репозиторий:
+
+   `git clone https://github.com/MaidelFauncere/kotogenerator.git`
+
+2. Перейти в папку проекта:
+
+   `cd kotogenerator`
+
+3. Установить зависимости:
+
+   `npm install`
+
+4. Запустить приложение:
+
+   `npm run dev`
+
+5. Открыть в браузере адрес, указанный в терминале.
+
+## 🌐 API
+
+Для получения случайных фотографий используется сервис [The Cat API](https://thecatapi.com/).
+
+Приложение отправляет HTTP-запросы к API и отображает полученные изображения. Для используемого запроса API-ключ не требуется.
+
+---
+
+Сделано с ❤️ и React.
